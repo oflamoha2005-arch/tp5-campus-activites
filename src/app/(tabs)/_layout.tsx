@@ -7,7 +7,7 @@ import { couleurs } from '@/constants/couleurs';
 /** Les trois onglets : Accueil, Activités, Infos. */
 export default function TabsLayout() {
   const insets = useSafeAreaInsets();
-  const hauteurBarre = 58 + insets.bottom;
+  const hauteurBarre = 74 + insets.bottom;
 
   return (
     <Tabs
@@ -19,11 +19,11 @@ export default function TabsLayout() {
         tabBarInactiveTintColor: couleurs.texteSecondaire,
         tabBarStyle: {
           height: hauteurBarre,
-          paddingTop: 8,
-          paddingBottom: 10 + insets.bottom,
+          paddingTop: 6,
+          paddingBottom: 8 + insets.bottom,
         },
-        tabBarLabelStyle: { fontSize: 12, fontWeight: '600' },
-        tabBarItemStyle: { paddingVertical: 2 },
+        tabBarLabelStyle: { fontSize: 11.5, fontWeight: '600', marginTop: 2 },
+        tabBarItemStyle: { paddingVertical: 0 },
       }}>
       <Tabs.Screen
         name="index"
@@ -54,5 +54,5 @@ export default function TabsLayout() {
 }
 
 const styles = {
-  icone: { fontSize: 17, lineHeight: 20 },
+  icone: { fontSize: 16, lineHeight: 18 },
 };
